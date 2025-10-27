@@ -1,0 +1,6 @@
+image:
+  repository: vinayvg016/todo-app
+  tag: latest
+  pullPolicy: IfNotPresent
+  namespace: todo-app-ns
+appMessage: "Todo Service is Running"
